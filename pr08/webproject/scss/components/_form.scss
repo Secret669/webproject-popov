@@ -1,0 +1,68 @@
+@use '../abstracts/variables' as *;
+
+// Блок field: label + input/textarea/select + error
+// Модифікатори: --invalid, --disabled
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: $space * 0.5;
+
+  &__label {
+    font-weight: 600;
+    font-size: $fs-sm;
+  }
+
+  &__input {
+    width: 100%;
+    padding: $space * 1.25 $space * 1.5;
+    border: 1px solid var(--color-border);
+    border-radius: $radius;
+    background: var(--color-bg);
+    color: var(--color-text);
+    font: inherit;
+    transition: border-color $transition, box-shadow $transition;
+
+    &:hover { border-color: var(--color-muted); }
+
+    &:focus-visible {
+      outline: none;
+      border-color: var(--color-primary);
+      box-shadow: 0 0 0 3px color-mix(in srgb, var(--color-primary) 30%, transparent);
+    }
+  }
+
+  &__error {
+    display: none;
+    color: var(--color-error);
+    font-size: $fs-sm;
+
+    // помилка позначається не лише кольором: значок + текст
+    &::before { content: '⚠ '; }
+  }
+
+  &--invalid &__input {
+    border-color: var(--color-error);
+    border-width: 2px;
+  }
+
+  &--invalid &__error { display: block; }
+
+  &--disabled {
+    opacity: 0.6;
+  }
+
+  &--disabled &__input { cursor: not-allowed; }
+}
+
+// Блок form — розміщення полів (відступи задає контейнер, а не поле)
+.form {
+  display: grid;
+  gap: $space * 2;
+  max-width: 560px;
+
+  &__actions {
+    display: flex;
+    gap: $space * 1.5;
+    flex-wrap: wrap;
+  }
+}

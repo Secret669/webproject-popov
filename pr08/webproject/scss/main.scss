@@ -1,0 +1,19 @@
+// Порядок важливий: каскад CSS
+@use 'abstracts/variables' as *;
+@use 'abstracts/mixins' as *;
+@use 'base/reset';
+@use 'base/theme';
+@use 'base/typography';
+@use 'layout/container';
+@use 'layout/header';
+@use 'layout/footer';
+@use 'components/button';
+@use 'components/form';
+@use 'components/card';
+@use 'components/nav';
+@use 'components/modal';
+@use 'components/alert';
+@use 'components/skeleton';
+@use 'pages/home';
+@use 'pages/ui-kit';
+@use 'pages/catalog';

@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Каталог · MetodHub</title>
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a class="header__logo" href="index.html">MetodHub</a>
+      <nav class="header__nav">
+        <a class="header__link" href="index.html">Головна</a>
+        <a class="header__link" href="catalog.html">Каталог</a>
+        <a class="header__link" href="#feedback">Зворотний зв'язок</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container page">
+    <h1 class="page__title">Каталог методичних матеріалів</h1>
+
+    <section class="toolbar" aria-label="Пошук, сортування і фільтр">
+      <div class="toolbar__row">
+        <div class="field toolbar__search">
+          <label class="field__label" for="search">Пошук у бібліотеці (англійською)</label>
+          <input class="field__input" id="search" name="q" type="search" placeholder="Наприклад: css, javascript, php" autocomplete="off">
+        </div>
+        <div class="field">
+          <label class="field__label" for="sort">Сортування</label>
+          <select class="field__input" id="sort" name="sort">
+            <option value="title">За назвою</option>
+            <option value="date">Спочатку новіші</option>
+            <option value="popular">За кількістю видань</option>
+          </select>
+        </div>
+        <div class="toolbar__actions">
+          <button class="button button--ghost" type="button" id="refresh">Оновити</button>
+          <button class="button button--ghost" type="button" id="reset-filters">Скинути фільтри</button>
+        </div>
+      </div>
+      <nav class="nav" id="categories" aria-label="Категорії"></nav>
+      <p class="hero__note" id="catalog-info" aria-live="polite"></p>
+    </section>
+
+    <section id="catalog" aria-live="polite"></section>
+
+    <section class="page__section" id="feedback" aria-labelledby="feedback-title">
+      <h2 class="page__subtitle" id="feedback-title">Зворотний зв'язок</h2>
+      <form class="form" id="feedback-form" novalidate>
+        <div class="field">
+          <label class="field__label" for="f-name">Ім'я *</label>
+          <input class="field__input" id="f-name" name="name" type="text" autocomplete="name" aria-describedby="f-name-error">
+          <p class="field__error" id="f-name-error"></p>
+        </div>
+        <div class="field">
+          <label class="field__label" for="f-email">Пошта *</label>
+          <input class="field__input" id="f-email" name="email" type="email" autocomplete="email" aria-describedby="f-email-error">
+          <p class="field__error" id="f-email-error"></p>
+        </div>
+        <div class="field">
+          <label class="field__label" for="f-group">Група (необов'язково)</label>
+          <input class="field__input" id="f-group" name="group" type="text" placeholder="5-ІПБ" aria-describedby="f-group-error">
+          <p class="field__error" id="f-group-error"></p>
+        </div>
+        <div class="field">
+          <label class="field__label" for="f-topic">Тема звернення *</label>
+          <select class="field__input" id="f-topic" name="topic" aria-describedby="f-topic-error">
+            <option value="">— оберіть —</option>
+            <option value="material">Запит на новий матеріал</option>
+            <option value="error">Помилка в матеріалі</option>
+            <option value="access">Доступ до облікового запису</option>
+            <option value="other">Інше</option>
+          </select>
+          <p class="field__error" id="f-topic-error"></p>
+        </div>
+        <div class="field">
+          <label class="field__label" for="f-message">Повідомлення *</label>
+          <textarea class="field__input" id="f-message" name="message" rows="4" aria-describedby="f-message-error"></textarea>
+          <p class="field__error" id="f-message-error"></p>
+        </div>
+        <div class="form__actions">
+          <button class="button button--primary" type="submit">Надіслати</button>
+        </div>
+        <div id="form-status" aria-live="polite"></div>
+      </form>
+    </section>
+  </main>
+
+  <div class="modal" id="details-modal" role="dialog" aria-modal="true" aria-labelledby="details-title">
+    <div class="modal__overlay" data-close></div>
+    <div class="modal__window">
+      <button class="modal__close" type="button" aria-label="Закрити" data-close>×</button>
+      <h2 class="modal__title" id="details-title"></h2>
+      <div class="modal__body"></div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container">
+      <p>Автор: Попов Артем, група 5-ІПБ · 2026</p>
+    </div>
+  </footer>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

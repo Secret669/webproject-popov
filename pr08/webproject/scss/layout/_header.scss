@@ -1,0 +1,33 @@
+@use '../abstracts/variables' as *;
+
+.header {
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+
+  &__inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: $space * 2;
+    min-height: $header-height;
+  }
+
+  &__logo {
+    color: var(--color-on-primary);
+    font-weight: 700;
+    font-size: $fs-lg;
+    text-decoration: none;
+  }
+
+  &__nav {
+    display: flex;
+    gap: $space * 3;
+  }
+
+  &__link {
+    color: var(--color-on-primary);
+    text-decoration: none;
+
+    &:hover { color: var(--color-secondary); }
+  }
+}
