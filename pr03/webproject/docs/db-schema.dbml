@@ -1,0 +1,43 @@
+// Ескіз структури БД «MetodHub». Відкрити на https://dbdiagram.io
+Table users {
+  id int [pk, increment]
+  name varchar(100)
+  email varchar(150) [unique]
+  password_hash varchar(255)
+  role enum('user', 'admin') [default: 'user']
+  created_at datetime
+}
+
+Table categories {
+  id int [pk, increment]
+  name varchar(100) [unique]
+  slug varchar(100) [unique]
+}
+
+Table materials {
+  id int [pk, increment]
+  title varchar(200)
+  description text
+  file_url varchar(255)
+  category_id int [ref: > categories.id]
+  author_id int [ref: > users.id]
+  downloads int [default: 0]
+  created_at datetime
+}
+
+Table favorites {
+  user_id int [ref: > users.id]
+  material_id int [ref: > materials.id]
+  created_at datetime
+  indexes { (user_id, material_id) [pk] }
+}
+
+Table messages {
+  id int [pk, increment]
+  name varchar(100)
+  email varchar(150)
+  subject varchar(200)
+  message text
+  is_read boolean [default: false]
+  created_at datetime
+}

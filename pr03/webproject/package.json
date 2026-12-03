@@ -1,0 +1,13 @@
+{
+  "name": "webproject-metodhub",
+  "version": "1.0.0",
+  "description": "MetodHub — каталог методичних матеріалів",
+  "private": true,
+  "scripts": {
+    "css": "sass scss/main.scss css/main.css --watch --style=expanded",
+    "build:css": "sass scss/main.scss css/main.css --style=compressed --no-source-map"
+  },
+  "devDependencies": {
+    "sass": "^1.83.0"
+  }
+}

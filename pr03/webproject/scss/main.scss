@@ -1,0 +1,14 @@
+// Порядок важливий: каскад CSS
+// 1. abstracts — змінні й міксини (CSS на виході не дають)
+// 2. base      — скидання, типографіка
+// 3. layout    — шапка, підвал, сітка
+// 4. components— кнопки, картки, форми (ПР4)
+// 5. pages     — правила конкретних сторінок
+@use 'abstracts/variables' as *;
+@use 'abstracts/mixins' as *;
+@use 'base/reset';
+@use 'base/typography';
+@use 'layout/container';
+@use 'layout/header';
+@use 'layout/footer';
+@use 'pages/home';
