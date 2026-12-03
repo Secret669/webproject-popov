@@ -96,7 +96,22 @@ export function Card({ material, onOpen }) {
 
 ## 5. Знімки екрана
 
-‹застосунок у браузері› · ‹дерево компонентів у React Developer Tools → Components, властивості `Card`›
+![Рис. 1. Застосунок React, зібраний з компонентів](screenshots/react-app.png)
+
+*Рис. 1. Застосунок React, зібраний з компонентів*
+
+Дерево компонентів (React Developer Tools → Components):
+
+```
+App
+├── Header
+├── Alert (variant="warning")
+├── MaterialList (items: Material[11], onOpen)
+│   └── Card ×11 (material, onOpen)
+│       └── Button (size="small", onClick)
+└── Footer
+```
+
 
 ## 6. Коміти
 

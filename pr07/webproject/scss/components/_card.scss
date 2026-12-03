@@ -34,6 +34,7 @@
 
   &__badge {
     align-self: flex-start;
+    justify-self: start; // і в grid-контейнері (тіло модального вікна)
     padding: 2px $space;
     border-radius: 999px;
     background: color-mix(in srgb, var(--color-primary) 15%, transparent);

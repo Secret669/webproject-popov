@@ -65,7 +65,26 @@ const debouncedLoad = debounce(() => load(), 300);
 
 ## 4. Знімки екрана
 
-‹завантаження› · ‹успіх› · ‹порожній результат› · ‹немає мережі (Network → Offline)› · ‹помилка сервера›
+![Рис. 1. Завантаження](screenshots/state-loading.png)
+
+*Рис. 1. Завантаження*
+
+![Рис. 2. Успіх](screenshots/state-success.png)
+
+*Рис. 2. Успіх*
+
+![Рис. 3. Порожній результат — окремий стан, не помилка](screenshots/state-empty.png)
+
+*Рис. 3. Порожній результат — окремий стан, не помилка*
+
+![Рис. 4. Немає мережі](screenshots/state-offline.png)
+
+*Рис. 4. Немає мережі*
+
+![Рис. 5. Помилка сервера (503)](screenshots/state-server-error.png)
+
+*Рис. 5. Помилка сервера (503)*
+
 
 ## 5. Кешування (`js/services/cache.js`)
 
@@ -82,7 +101,12 @@ export function readCache(key, ttl = CACHE_TTL, now = Date.now()) {
   «з кешу, збережено о 19:23:05»);
 * кнопка **«Оновити»** викликає `load({ force: true })` і ігнорує кеш.
 
-‹знімок вкладки Application → Local Storage›
+Вміст Local Storage після пошуку: `metodhub:cache:web development`, `metodhub:cache:css` (`{ savedAt, data }`) і `metodhub:filters` (`{"query":"css","category":null,"sort":"popular"}`).
+
+![Рис. 6. Після перезавантаження: пошук «css» і сортування відновлено, дані взято з кешу без запиту](screenshots/cache-and-restored-filters.png)
+
+*Рис. 6. Після перезавантаження: пошук «css» і сортування відновлено, дані взято з кешу без запиту*
+
 
 ## 6. Збереження стану фільтрів (`js/utils/persist.js`)
 

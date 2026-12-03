@@ -241,6 +241,7 @@ body {
 }
 .card__badge {
   align-self: flex-start;
+  justify-self: start;
   padding: 2px 8px;
   border-radius: 999px;
   background: color-mix(in srgb, var(--color-primary) 15%, transparent);

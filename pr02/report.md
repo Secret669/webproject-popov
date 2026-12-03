@@ -11,7 +11,12 @@
 із захищеними маршрутами, два сценарії, сутності й зв'язки, таблиця стеку) повністю наведено
 у файлі [`webproject/docs/tz.md`](webproject/docs/tz.md); схема БД —
 [`webproject/docs/db-schema.dbml`](webproject/docs/db-schema.dbml)
-(‹вставити знімок діаграми з dbdiagram.io›).
+.
+
+![Рис. 1. Ескіз структури бази даних: сутності, атрибути, зв'язки](screenshots/db-schema.png)
+
+*Рис. 1. Ескіз структури бази даних: сутності, атрибути, зв'язки*
+
 
 **Коміт:** `Додано технічне завдання та ескіз структури БД` — https://github.com/Secret669/webproject-popov/commit/c44ae8c
 

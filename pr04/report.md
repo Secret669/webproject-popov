@@ -41,7 +41,18 @@
 
 ## 4. Знімки екрана
 
-‹`ui-kit.html` у світлій темі› · ‹у темній темі (кнопка «Темна тема» в шапці)›
+![Рис. 1. Сторінка ui-kit.html — світла тема](screenshots/ui-kit-light.png)
+
+*Рис. 1. Сторінка ui-kit.html — світла тема*
+
+![Рис. 2. Сторінка ui-kit.html — темна тема (data-theme="dark")](screenshots/ui-kit-dark.png)
+
+*Рис. 2. Сторінка ui-kit.html — темна тема (data-theme="dark")*
+
+![Рис. 3. Індикатор фокусу :focus-visible під час навігації клавішею Tab](screenshots/focus-visible.png)
+
+*Рис. 3. Індикатор фокусу :focus-visible під час навігації клавішею Tab*
+
 
 ## 5. Перевірка контрасту (WCAG, вимога ≥ 4.5:1)
 
