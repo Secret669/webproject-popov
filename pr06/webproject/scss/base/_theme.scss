@@ -1,0 +1,41 @@
+@use '../abstracts/variables' as *;
+
+// Кольори, що змінюються між темами, — користувацькі властивості.
+// Розміри, шрифти, точки адаптивності лишаються змінними SCSS.
+:root {
+  --color-bg: #{$color-bg};
+  --color-surface: #f8faf9;
+  --color-text: #{$color-text};
+  --color-muted: #{$color-muted};
+  --color-border: #{$color-border};
+  --color-primary: #{$color-primary};
+  --color-primary-dark: #{$color-primary-dark};
+  --color-on-primary: #{$color-on-primary};
+  --color-secondary: #{$color-secondary};
+  --color-success: #1e7a46;
+  --color-success-bg: #e8f5ee;
+  --color-error: #b42318;
+  --color-error-bg: #fdecea;
+  --color-warning: #8a5a00;
+  --color-warning-bg: #fff4dc;
+  --color-overlay: rgba(15, 23, 20, 0.55);
+}
+
+[data-theme="dark"] {
+  --color-bg: #12181b;
+  --color-surface: #1b2428;
+  --color-text: #e8eaed;
+  --color-muted: #a3acb5;
+  --color-border: #2f3b40;
+  --color-primary: #4f9d75;
+  --color-primary-dark: #3f8662;
+  --color-on-primary: #0b1210;
+  --color-secondary: #f5b83d;
+  --color-success: #6fd39a;
+  --color-success-bg: #143024;
+  --color-error: #ff8a80;
+  --color-error-bg: #3a1a18;
+  --color-warning: #ffc861;
+  --color-warning-bg: #36290e;
+  --color-overlay: rgba(0, 0, 0, 0.7);
+}

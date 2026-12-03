@@ -1,0 +1,39 @@
+@use '../abstracts/variables' as *;
+
+// Блок nav — горизонтальне меню / перемикач категорій
+.nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: $space;
+  list-style: none;
+
+  &__link {
+    display: inline-block;
+    padding: $space $space * 2;
+    border: 1px solid var(--color-border);
+    border-radius: 999px;
+    background: transparent;
+    color: var(--color-text);
+    font: inherit;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background $transition, color $transition, border-color $transition;
+
+    &:hover { border-color: var(--color-primary); color: var(--color-primary); }
+
+    &:focus-visible {
+      outline: 2px solid var(--color-primary);
+      outline-offset: 2px;
+    }
+
+    // активний пункт: колір + жирність + підкреслення, а не лише колір
+    &--active {
+      background: var(--color-primary);
+      border-color: var(--color-primary);
+      color: var(--color-on-primary);
+      font-weight: 700;
+
+      &:hover { color: var(--color-on-primary); }
+    }
+  }
+}

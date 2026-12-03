@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="uk" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UI-кіт · MetodHub</title>
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a class="header__logo" href="index.html">MetodHub</a>
+      <nav class="header__nav">
+        <a class="header__link" href="index.html">Головна</a>
+        <a class="header__link" href="ui-kit.html">UI-кіт</a>
+      </nav>
+      <button class="button button--ghost button--small" type="button" id="theme-toggle"
+              style="color: var(--color-on-primary); border-color: currentColor">Темна тема</button>
+    </div>
+  </header>
+
+  <main class="container kit">
+    <h1>UI-кіт проєкту</h1>
+
+    <section class="kit__section" aria-labelledby="k-button">
+      <h2 class="kit__title" id="k-button">button</h2>
+      <div class="kit__row">
+        <button class="button button--primary" type="button">Основна</button>
+        <button class="button button--secondary" type="button">Другорядна</button>
+        <button class="button button--ghost" type="button">Прозора</button>
+        <button class="button button--primary button--small" type="button">Мала</button>
+        <button class="button button--primary" type="button" disabled>Вимкнена</button>
+        <button class="button button--ghost" type="button" disabled>Вимкнена</button>
+      </div>
+      <p class="hero__note">Стани: :hover, :focus-visible (перевірте клавішею Tab), :active, [disabled].</p>
+    </section>
+
+    <section class="kit__section" aria-labelledby="k-field">
+      <h2 class="kit__title" id="k-field">field</h2>
+      <form class="form" novalidate>
+        <div class="field">
+          <label class="field__label" for="kit-name">Ім'я</label>
+          <input class="field__input" id="kit-name" name="name" type="text" placeholder="Іван Петренко">
+          <p class="field__error" id="kit-name-error"></p>
+        </div>
+        <div class="field field--invalid">
+          <label class="field__label" for="kit-email">Пошта</label>
+          <input class="field__input" id="kit-email" name="email" type="email" value="ivan@" aria-invalid="true" aria-describedby="kit-email-error">
+          <p class="field__error" id="kit-email-error">Некоректна адреса пошти</p>
+        </div>
+        <div class="field">
+          <label class="field__label" for="kit-cat">Категорія</label>
+          <select class="field__input" id="kit-cat" name="category">
+            <option>Лекції</option>
+            <option>Практичні роботи</option>
+          </select>
+        </div>
+        <div class="field">
+          <label class="field__label" for="kit-msg">Повідомлення</label>
+          <textarea class="field__input" id="kit-msg" name="message" rows="3"></textarea>
+        </div>
+        <div class="field field--disabled">
+          <label class="field__label" for="kit-dis">Недоступне поле</label>
+          <input class="field__input" id="kit-dis" type="text" value="Лише для читання" disabled>
+        </div>
+        <div class="form__actions">
+          <button class="button button--primary" type="submit">Надіслати</button>
+          <button class="button button--ghost" type="reset">Очистити</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="kit__section" aria-labelledby="k-card">
+      <h2 class="kit__title" id="k-card">card</h2>
+      <div class="card-grid">
+        <article class="card">
+          <div class="card__body">
+            <span class="card__badge">Практичні роботи</span>
+            <h3 class="card__title">Рефакторинг стилів засобами SCSS</h3>
+            <p class="card__text">Партіали, змінні, міксини та перевірка результату компіляції.</p>
+          </div>
+          <div class="card__footer">
+            <span>01.09.2026</span>
+            <button class="button button--primary button--small" type="button">Детальніше</button>
+          </div>
+        </article>
+        <article class="card card--featured">
+          <div class="card__body">
+            <span class="card__badge">Лекції</span>
+            <h3 class="card__title">Методологія БЕМ (card--featured)</h3>
+            <p class="card__text">Блоки, елементи, модифікатори та правила іменування класів у великих проєктах.</p>
+          </div>
+          <div class="card__footer">
+            <span>08.09.2026</span>
+            <button class="button button--primary button--small" type="button">Детальніше</button>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card__body">
+            <span class="card__badge">Презентації</span>
+            <h3 class="card__title">Дуже довга назва матеріалу, яка не вміщується у два рядки й обрізається трикрапкою завдяки міксину text-truncate</h3>
+            <p class="card__text">Короткий опис.</p>
+          </div>
+          <div class="card__footer">
+            <span>15.09.2026</span>
+            <button class="button button--primary button--small" type="button">Детальніше</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="kit__section" aria-labelledby="k-nav">
+      <h2 class="kit__title" id="k-nav">nav</h2>
+      <nav class="nav" aria-label="Категорії">
+        <button class="nav__link nav__link--active" type="button" aria-pressed="true">Усі</button>
+        <button class="nav__link" type="button" aria-pressed="false">Лекції</button>
+        <button class="nav__link" type="button" aria-pressed="false">Практичні роботи</button>
+        <button class="nav__link" type="button" aria-pressed="false">Презентації</button>
+      </nav>
+    </section>
+
+    <section class="kit__section" aria-labelledby="k-alert">
+      <h2 class="kit__title" id="k-alert">alert</h2>
+      <div class="alert alert--success" role="status">Повідомлення надіслано. Дякуємо!</div>
+      <div class="alert alert--error" role="alert">Сервер тимчасово недоступний. Спробуйте пізніше.</div>
+      <div class="alert alert--warning">Ви не ввійшли — вибране не буде збережено.</div>
+      <div class="alert">За вашим запитом нічого не знайдено.</div>
+    </section>
+
+    <section class="kit__section" aria-labelledby="k-modal">
+      <h2 class="kit__title" id="k-modal">modal</h2>
+      <div class="kit__row">
+        <button class="button button--primary" type="button" id="open-modal">Відкрити модальне вікно</button>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal" id="demo-modal" role="dialog" aria-modal="true" aria-labelledby="demo-modal-title">
+    <div class="modal__overlay" data-close></div>
+    <div class="modal__window">
+      <button class="modal__close" type="button" aria-label="Закрити" data-close>×</button>
+      <h2 class="modal__title" id="demo-modal-title">Модальне вікно</h2>
+      <p>Блок <code>modal</code> з елементами <code>__overlay</code>, <code>__window</code>, <code>__close</code>
+        і модифікатором <code>--open</code>.</p>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container">
+      <p>Автор: Попов Артем, група 5-ІПБ · 2026</p>
+    </div>
+  </footer>
+
+  <script>
+    // Демонстрація: перемикання теми та показ модального вікна (повна логіка — ПР6)
+    const root = document.documentElement;
+    const toggle = document.getElementById('theme-toggle');
+    toggle.addEventListener('click', () => {
+      const dark = root.dataset.theme === 'dark';
+      root.dataset.theme = dark ? 'light' : 'dark';
+      toggle.textContent = dark ? 'Темна тема' : 'Світла тема';
+    });
+
+    const modal = document.getElementById('demo-modal');
+    const opener = document.getElementById('open-modal');
+    opener.addEventListener('click', () => {
+      modal.classList.add('modal--open');
+      modal.querySelector('.modal__close').focus();
+    });
+    modal.addEventListener('click', (e) => {
+      if (e.target.closest('[data-close]')) {
+        modal.classList.remove('modal--open');
+        opener.focus();
+      }
+    });
+  </script>
+</body>
+</html>
