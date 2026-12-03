@@ -1,0 +1,7 @@
+@use '../abstracts/variables' as *;
+
+.footer {
+  border-top: 1px solid var(--color-border);
+  padding: $space * 3 0;
+  color: var(--color-muted);
+}

@@ -1,0 +1,40 @@
+@use '../abstracts/variables' as *;
+
+// Блок alert. Модифікатори: --success, --error, --warning, --info
+// Тип повідомлення передається значком і текстом, а не лише кольором.
+.alert {
+  display: flex;
+  gap: $space * 1.5;
+  align-items: flex-start;
+  padding: $space * 1.5 $space * 2;
+  border: 1px solid var(--color-border);
+  border-left-width: 4px;
+  border-radius: $radius;
+  background: var(--color-surface);
+
+  &::before {
+    content: 'ℹ';
+    font-weight: 700;
+  }
+
+  &--success {
+    border-color: var(--color-success);
+    background: var(--color-success-bg);
+    color: var(--color-success);
+    &::before { content: '✓'; }
+  }
+
+  &--error {
+    border-color: var(--color-error);
+    background: var(--color-error-bg);
+    color: var(--color-error);
+    &::before { content: '✕'; }
+  }
+
+  &--warning {
+    border-color: var(--color-warning);
+    background: var(--color-warning-bg);
+    color: var(--color-warning);
+    &::before { content: '!'; }
+  }
+}

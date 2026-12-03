@@ -1,0 +1,58 @@
+@use '../abstracts/variables' as *;
+@use '../abstracts/mixins' as *;
+
+// Блок modal. Прихований за замовчуванням, показується модифікатором --open
+.modal {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  @include flex-center;
+  display: none; // після міксина: інакше display: flex з міксина перекриє приховування
+  padding: $space * 2;
+
+  &--open { display: flex; }
+
+  &__overlay {
+    position: absolute;
+    inset: 0;
+    background: var(--color-overlay);
+  }
+
+  &__window {
+    position: relative;
+    width: 100%;
+    max-width: 560px;
+    max-height: 90vh;
+    overflow-y: auto;
+    padding: $space * 4 $space * 3 $space * 3;
+    border-radius: $radius;
+    background: var(--color-bg);
+    color: var(--color-text);
+    box-shadow: $shadow;
+  }
+
+  &__title {
+    margin-bottom: $space * 2;
+    padding-right: $space * 4;
+    font-size: $fs-xl;
+    line-height: 1.25;
+  }
+
+  &__close {
+    position: absolute;
+    top: $space;
+    right: $space;
+    width: 40px;
+    height: 40px;
+    border: none;
+    border-radius: 50%;
+    background: transparent;
+    color: var(--color-text);
+    font-size: 1.5rem;
+    line-height: 1;
+    cursor: pointer;
+
+    &:hover { background: var(--color-border); }
+    &:focus-visible { outline: 2px solid var(--color-primary); }
+  }
+}
