@@ -1,5 +1,10 @@
 # Практичні роботи 1–10 · Вебтехнології та вебдизайн
 
+**Виконав:** Попов Артем, група 5-ІПБ
+
+**Репозиторій:** https://github.com/Secret669/webproject-popov  
+**GitHub Pages:** https://secret669.github.io/webproject-popov/pr08/webproject/catalog.html (каталог ПР08), https://secret669.github.io/webproject-popov/pr04/webproject/ui-kit.html (UI-кіт)
+
 Наскрізний проєкт: **«Каталог методичних матеріалів»** (MetodHub) — React + PHP + MySQL.
 
 Кожна тека `prNN/` — це стан проєкту після відповідної практичної роботи плюс `report.md`

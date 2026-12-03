@@ -16,7 +16,7 @@ git init
 # створити README.md і .gitignore (див. теку webproject/)
 git add .
 git commit -m "Створено структуру проєкту та README"
-git remote add origin https://github.com/<логін>/webproject-popov.git
+git remote add origin https://github.com/Secret669/webproject-popov.git
 git branch -M main
 git push -u origin main
 
@@ -35,7 +35,7 @@ git log --oneline --graph --all
 
 # Завдання 5 — GitHub Pages
 # Settings → Pages → Source: Deploy from a branch → Branch: main / (root) → Save
-# Адреса: https://<логін>.github.io/webproject-popov/
+# Адреса: https://Secret669.github.io/webproject-popov/
 ```
 
 Очікуваний вигляд `git log --oneline --graph --all` (≥ 4 комітів):

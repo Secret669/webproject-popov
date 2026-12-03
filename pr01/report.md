@@ -27,8 +27,8 @@
 
 ## 3. Посилання
 
-* Репозиторій: `https://github.com/‹логін›/webproject-popov`
-* GitHub Pages: `https://‹логін›.github.io/webproject-popov/` — віддається за **HTTPS**,
+* Репозиторій: https://github.com/Secret669/webproject-popov
+* GitHub Pages: https://secret669.github.io/webproject-popov/pr01/webproject/ — віддається за **HTTPS**,
   код стану **200** (повторне відкриття — 304 Not Modified з кешу).
 
 ## 4. Історія комітів

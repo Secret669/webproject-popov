@@ -13,7 +13,7 @@
 [`webproject/docs/db-schema.dbml`](webproject/docs/db-schema.dbml)
 (‹вставити знімок діаграми з dbdiagram.io›).
 
-**Коміт:** `Додано технічне завдання та ескіз структури БД` — ‹посилання на коміт›
+**Коміт:** `Додано технічне завдання та ескіз структури БД` — https://github.com/Secret669/webproject-popov/commit/c44ae8c
 
 ```bash
 git add docs/ README.md
